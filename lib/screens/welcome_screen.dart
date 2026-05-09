@@ -22,12 +22,12 @@ class WelcomeScreen extends StatelessWidget {
                   gradient: LinearGradient(
                     colors: [
                       const Color(0xFF00D4AA),
-                      const Color(0xFF00D4AA).withOpacity(0.7),
+                      const Color(0xFF00D4AA).withValues(alpha: 0.7),
                     ],
                   ),
                   boxShadow: [
                     BoxShadow(
-                      color: const Color(0xFF00D4AA).withOpacity(0.4),
+                      color: const Color(0xFF00D4AA).withValues(alpha: 0.4),
                       blurRadius: 30,
                       spreadRadius: 5,
                     ),
@@ -148,7 +148,7 @@ class _InfoRow extends StatelessWidget {
           width: 36,
           height: 36,
           decoration: BoxDecoration(
-            color: color.withOpacity(0.15),
+            color: color.withValues(alpha: 0.15),
             borderRadius: BorderRadius.circular(10),
           ),
           child: Icon(icon, color: color, size: 20),

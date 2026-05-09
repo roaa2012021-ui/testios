@@ -1,7 +1,6 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show rootBundle;
-import 'package:flutter_localizations/flutter_localizations.dart';
 
 /// مدير الترجمات — يحمّل JSON ويوفّر الترجمة عبر context.tr('key')
 class AppLocalizations {

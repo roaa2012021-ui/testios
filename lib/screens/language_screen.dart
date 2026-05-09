@@ -77,12 +77,12 @@ class LanguageScreen extends StatelessWidget {
       margin: const EdgeInsets.symmetric(vertical: 4),
       decoration: BoxDecoration(
         color: isSelected
-            ? const Color(0xFF00D4AA).withOpacity(0.08)
+            ? const Color(0xFF00D4AA).withValues(alpha: 0.08)
             : const Color(0xFF111827),
         borderRadius: BorderRadius.circular(12),
         border: Border.all(
           color: isSelected
-              ? const Color(0xFF00D4AA).withOpacity(0.5)
+              ? const Color(0xFF00D4AA).withValues(alpha: 0.5)
               : const Color(0xFF1F2937),
         ),
       ),

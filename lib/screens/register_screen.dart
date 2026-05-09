@@ -53,6 +53,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
     setState(() => _error = null);
     if (!_validate()) return;
 
+    final navigator = Navigator.of(context);
+    final errRegister = context.tr('register.errorRegister');
+    final errConnection = context.tr('register.errorConnection');
+
     setState(() => _loading = true);
     try {
       final r = await ApiService.register(
@@ -67,14 +71,13 @@ class _RegisterScreenState extends State<RegisterScreen> {
           await ApiService.login(_user.text.trim(), _pass.text.trim());
         }
         if (!mounted) return;
-        Navigator.pushReplacement(
-          context,
+        navigator.pushReplacement(
           MaterialPageRoute(
               builder: (_) => const ConnectApiScreen(fromRegister: true)),
         );
       } else {
         final detail = r['detail'];
-        String msg = context.tr('register.errorRegister');
+        String msg = errRegister;
         if (detail is String) {
           msg = detail;
         } else if (detail is List && detail.isNotEmpty) {
@@ -83,7 +86,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
         setState(() => _error = msg);
       }
     } catch (e) {
-      setState(() => _error = context.tr('register.errorConnection'));
+      setState(() => _error = errConnection);
     } finally {
       if (mounted) setState(() => _loading = false);
     }

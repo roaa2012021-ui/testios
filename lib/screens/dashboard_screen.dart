@@ -71,10 +71,9 @@ class _DashboardScreenState extends State<DashboardScreen> {
               icon: const Icon(Icons.logout),
               tooltip: context.tr('dashboard.logout'),
               onPressed: () async {
+                final navigator = Navigator.of(context);
                 await ApiService.logout();
-                if (!mounted) return;
-                Navigator.pushReplacement(
-                    context,
+                navigator.pushReplacement(
                     MaterialPageRoute(
                         builder: (_) => const LoginScreen()));
               }),
@@ -131,7 +130,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                         Switch(
                           value: _profile?['is_trading'] == true,
                           onChanged: _toggleTrading,
-                          activeColor: const Color(0xFF00D4AA),
+                          activeThumbColor: const Color(0xFF00D4AA),
                         ),
                       ],
                     ),

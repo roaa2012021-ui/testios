@@ -211,12 +211,12 @@ class _ConnectApiScreenState extends State<ConnectApiScreen> {
           begin: Alignment.topLeft,
           end: Alignment.bottomRight,
           colors: [
-            const Color(0xFFF59E0B).withOpacity(0.08),
-            const Color(0xFFEF4444).withOpacity(0.04),
+            const Color(0xFFF59E0B).withValues(alpha: 0.08),
+            const Color(0xFFEF4444).withValues(alpha: 0.04),
           ],
         ),
         borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: const Color(0xFFF59E0B).withOpacity(0.4)),
+        border: Border.all(color: const Color(0xFFF59E0B).withValues(alpha: 0.4)),
       ),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -248,10 +248,10 @@ class _ConnectApiScreenState extends State<ConnectApiScreen> {
               padding:
                   const EdgeInsets.symmetric(vertical: 12, horizontal: 14),
               decoration: BoxDecoration(
-                color: Colors.black.withOpacity(0.5),
+                color: Colors.black.withValues(alpha: 0.5),
                 borderRadius: BorderRadius.circular(8),
                 border: Border.all(
-                    color: const Color(0xFFF59E0B).withOpacity(0.5)),
+                    color: const Color(0xFFF59E0B).withValues(alpha: 0.5)),
               ),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -277,7 +277,7 @@ class _ConnectApiScreenState extends State<ConnectApiScreen> {
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: Colors.black.withOpacity(0.25),
+              color: Colors.black.withValues(alpha: 0.25),
               borderRadius: BorderRadius.circular(8),
             ),
             child: Column(
@@ -316,12 +316,12 @@ class _ConnectApiScreenState extends State<ConnectApiScreen> {
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           color: value
-              ? const Color(0xFF00D4AA).withOpacity(0.08)
+              ? const Color(0xFF00D4AA).withValues(alpha: 0.08)
               : const Color(0xFF111827),
           borderRadius: BorderRadius.circular(10),
           border: Border.all(
             color: value
-                ? const Color(0xFF00D4AA).withOpacity(0.5)
+                ? const Color(0xFF00D4AA).withValues(alpha: 0.5)
                 : const Color(0xFF1F2937),
           ),
         ),
