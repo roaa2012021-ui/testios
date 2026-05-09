@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "نظام Copy Trading الاحترافي",
+
+  "common": {
+    "next": "التالي",
+    "back": "رجوع",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "loading": "جارٍ التحميل...",
+    "error": "خطأ",
+    "success": "تم بنجاح",
+    "retry": "إعادة المحاولة",
+    "skip": "تخطي",
+    "continue": "متابعة",
+    "done": "تم",
+    "close": "إغلاق"
+  },
+
+  "login": {
+    "title": "تسجيل الدخول",
+    "subtitle": "سجّل دخولك للبدء",
+    "username": "اسم المستخدم",
+    "password": "كلمة المرور",
+    "loginButton": "دخول",
+    "or": "أو",
+    "createAccount": "🚀 إنشاء حساب جديد",
+    "noAccount": "ليس لديك حساب؟",
+    "errorInvalid": "بيانات الدخول غير صحيحة",
+    "errorConnection": "خطأ في الاتصال"
+  },
+
+  "register": {
+    "title": "🚀 إنشاء حساب جديد",
+    "subtitle": "انضم لنظام Copy Trading الاحترافي",
+    "username": "اسم المستخدم",
+    "usernameHint": "اسم المستخدم",
+    "email": "البريد الإلكتروني",
+    "emailHint": "name@example.com",
+    "password": "كلمة المرور",
+    "passwordHint": "••••••",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "registerButton": "إنشاء الحساب ←",
+    "haveAccount": "لديك حساب؟ سجّل دخولك",
+    "errorUsernameShort": "❌ اسم المستخدم يجب أن يكون 3 أحرف على الأقل",
+    "errorUsernameInvalid": "❌ اسم المستخدم يحوي حروفاً إنجليزية وأرقاماً فقط",
+    "errorEmailInvalid": "❌ بريد إلكتروني غير صحيح",
+    "errorPasswordShort": "❌ كلمة السر يجب أن تكون 6 أحرف على الأقل",
+    "errorPasswordsMismatch": "❌ كلمتا السر غير متطابقتين",
+    "errorRegister": "فشل التسجيل",
+    "errorConnection": "خطأ في الاتصال"
+  },
+
+  "api": {
+    "title": "ربط Binance API",
+    "ipWhitelistTitle": "🔐 خطوة أمان إجبارية — IP Whitelist",
+    "ipWhitelistDesc": "لحماية أموالك، يجب تقييد مفاتيح API بـ IP السيرفر فقط:",
+    "ipCopyHint": "اضغط للنسخ",
+    "ipCopiedSuccess": "✅ تم نسخ الـ IP",
+    "step1": "ادخل Binance ← API Management",
+    "step2": "اضغط \"Edit Restrictions\" على مفتاحك",
+    "step3": "اختر \"Restrict access to trusted IPs only\"",
+    "step4": "الصق الـ IP أعلاه واحفظ",
+    "step5": "فعّل: Reading + Futures",
+    "step6": "أبقِ مغلقاً: Withdrawals",
+    "checkIpTitle": "فعّلت IP Whitelist",
+    "checkIpSubtitle": "وضعت الـ IP: {ip} في إعدادات API",
+    "checkWithdrawTitle": "صلاحية السحب مغلقة",
+    "checkWithdrawSubtitle": "Enable Withdrawals لم يتم تفعيله",
+    "apiKey": "API Key",
+    "apiKeyHint": "الصق API Key الخاص بك",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "الصق API Secret الخاص بك",
+    "saveButton": "حفظ مفاتيح API",
+    "saveAndContinue": "حفظ والمتابعة ←",
+    "successSaved": "✅ تم حفظ المفاتيح بنجاح",
+    "errorIpRequired": "⚠️ يجب تأكيد تفعيل IP Whitelist أولاً",
+    "errorWithdrawRequired": "⚠️ يجب تأكيد إغلاق صلاحية السحب",
+    "errorKeysInvalid": "❌ أدخل API Key و API Secret صحيحين",
+    "errorSaveFailed": "فشل الحفظ",
+    "encryptionNote": "🔒 مفاتيحك مشفرة في قاعدة بياناتنا، ولا يمكن لأحد رؤيتها"
+  },
+
+  "welcome": {
+    "title": "مرحباً بك! 🎉",
+    "subtitle": "تم إنشاء حسابك بنجاح",
+    "infoReady": "حسابك جاهز للاستخدام",
+    "infoReadyDesc": "تم ربط مفاتيح Binance بنجاح",
+    "infoPending": "بانتظار تفعيل الأدمن",
+    "infoPendingDesc": "سيتم تفعيل اشتراكك بعد التواصل مع الدعم",
+    "infoNotifications": "إشعارات الصفقات",
+    "infoNotificationsDesc": "ستصلك إشعارات بكل صفقة تُفتح أو تُغلق تلقائياً",
+    "goToDashboard": "الذهاب للوحة الرئيسية ←"
+  },
+
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "balance": "الرصيد",
+    "openTrades": "صفقات مفتوحة",
+    "totalPnl": "الربح/الخسارة",
+    "winRate": "نسبة الفوز",
+    "tradingStatus": "حالة التداول",
+    "active": "نشط",
+    "inactive": "متوقف",
+    "logout": "تسجيل الخروج",
+    "settings": "الإعدادات",
+    "language": "اللغة",
+    "myTrades": "صفقاتي",
+    "linkApi": "ربط مفاتيح API"
+  },
+
+  "language": {
+    "title": "اختر اللغة",
+    "subtitle": "اختر لغتك المفضّلة",
+    "system": "لغة النظام"
+  }
+}

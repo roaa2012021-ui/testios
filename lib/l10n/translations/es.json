@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "Sistema Profesional de Copy Trading",
+
+  "common": {
+    "next": "Siguiente",
+    "back": "Atrás",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "retry": "Reintentar",
+    "skip": "Omitir",
+    "continue": "Continuar",
+    "done": "Hecho",
+    "close": "Cerrar"
+  },
+
+  "login": {
+    "title": "Iniciar Sesión",
+    "subtitle": "Inicia sesión para comenzar",
+    "username": "Nombre de Usuario",
+    "password": "Contraseña",
+    "loginButton": "Iniciar Sesión",
+    "or": "O",
+    "createAccount": "🚀 Crear Cuenta Nueva",
+    "noAccount": "¿No tienes cuenta?",
+    "errorInvalid": "Credenciales inválidas",
+    "errorConnection": "Error de conexión"
+  },
+
+  "register": {
+    "title": "🚀 Crear Cuenta Nueva",
+    "subtitle": "Únete a nuestro sistema profesional de Copy Trading",
+    "username": "Nombre de Usuario",
+    "usernameHint": "username",
+    "email": "Correo Electrónico",
+    "emailHint": "name@example.com",
+    "password": "Contraseña",
+    "passwordHint": "••••••",
+    "confirmPassword": "Confirmar Contraseña",
+    "registerButton": "Crear Cuenta →",
+    "haveAccount": "¿Tienes cuenta? Inicia sesión",
+    "errorUsernameShort": "❌ El nombre de usuario debe tener al menos 3 caracteres",
+    "errorUsernameInvalid": "❌ El nombre de usuario solo debe contener letras y números",
+    "errorEmailInvalid": "❌ Correo electrónico inválido",
+    "errorPasswordShort": "❌ La contraseña debe tener al menos 6 caracteres",
+    "errorPasswordsMismatch": "❌ Las contraseñas no coinciden",
+    "errorRegister": "Registro fallido",
+    "errorConnection": "Error de conexión"
+  },
+
+  "api": {
+    "title": "Conectar Binance API",
+    "ipWhitelistTitle": "🔐 Paso de Seguridad Obligatorio — IP Whitelist",
+    "ipWhitelistDesc": "Para proteger tus fondos, restringe tus claves API solo a nuestra IP del servidor:",
+    "ipCopyHint": "Toca para copiar",
+    "ipCopiedSuccess": "✅ IP copiada al portapapeles",
+    "step1": "Ve a Binance → API Management",
+    "step2": "Haz clic en \"Edit Restrictions\" en tu clave",
+    "step3": "Elige \"Restrict access to trusted IPs only\"",
+    "step4": "Pega la IP arriba y guarda",
+    "step5": "Habilita: Reading + Futures",
+    "step6": "Mantén deshabilitado: Withdrawals",
+    "checkIpTitle": "He activado IP Whitelist",
+    "checkIpSubtitle": "He configurado la IP: {ip} en la configuración API",
+    "checkWithdrawTitle": "Permiso de retiro deshabilitado",
+    "checkWithdrawSubtitle": "Enable Withdrawals NO está activado",
+    "apiKey": "API Key",
+    "apiKeyHint": "Pega tu API Key de Binance",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "Pega tu API Secret de Binance",
+    "saveButton": "Guardar Claves API",
+    "saveAndContinue": "Guardar y Continuar →",
+    "successSaved": "✅ Claves API guardadas con éxito",
+    "errorIpRequired": "⚠️ Primero debes confirmar la activación de IP Whitelist",
+    "errorWithdrawRequired": "⚠️ Debes confirmar que el permiso de retiro está deshabilitado",
+    "errorKeysInvalid": "❌ Por favor ingresa API Key y Secret válidos",
+    "errorSaveFailed": "Error al guardar",
+    "encryptionNote": "🔒 Tus claves están encriptadas en nuestra base de datos"
+  },
+
+  "welcome": {
+    "title": "¡Bienvenido! 🎉",
+    "subtitle": "Tu cuenta ha sido creada con éxito",
+    "infoReady": "Tu cuenta está lista para usar",
+    "infoReadyDesc": "Claves de Binance API conectadas con éxito",
+    "infoPending": "Pendiente de activación del admin",
+    "infoPendingDesc": "Tu suscripción se activará después de contactar con soporte",
+    "infoNotifications": "Notificaciones de operaciones",
+    "infoNotificationsDesc": "Recibirás notificaciones por cada operación abierta o cerrada automáticamente",
+    "goToDashboard": "Ir al Panel →"
+  },
+
+  "dashboard": {
+    "title": "Panel",
+    "balance": "Balance",
+    "openTrades": "Operaciones Abiertas",
+    "totalPnl": "P&L Total",
+    "winRate": "Tasa de Éxito",
+    "tradingStatus": "Estado de Trading",
+    "active": "Activo",
+    "inactive": "Inactivo",
+    "logout": "Cerrar Sesión",
+    "settings": "Configuración",
+    "language": "Idioma",
+    "myTrades": "Mis Operaciones",
+    "linkApi": "Vincular Claves API"
+  },
+
+  "language": {
+    "title": "Elegir Idioma",
+    "subtitle": "Selecciona tu idioma preferido",
+    "system": "Predeterminado del Sistema"
+  }
+}

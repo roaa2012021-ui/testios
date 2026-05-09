@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "专业跟单交易系统",
+
+  "common": {
+    "next": "下一步",
+    "back": "返回",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "retry": "重试",
+    "skip": "跳过",
+    "continue": "继续",
+    "done": "完成",
+    "close": "关闭"
+  },
+
+  "login": {
+    "title": "登录",
+    "subtitle": "登录开始使用",
+    "username": "用户名",
+    "password": "密码",
+    "loginButton": "登录",
+    "or": "或",
+    "createAccount": "🚀 创建新账户",
+    "noAccount": "没有账户？",
+    "errorInvalid": "凭证无效",
+    "errorConnection": "连接错误"
+  },
+
+  "register": {
+    "title": "🚀 创建新账户",
+    "subtitle": "加入我们的专业跟单交易系统",
+    "username": "用户名",
+    "usernameHint": "username",
+    "email": "电子邮箱",
+    "emailHint": "name@example.com",
+    "password": "密码",
+    "passwordHint": "••••••",
+    "confirmPassword": "确认密码",
+    "registerButton": "创建账户 →",
+    "haveAccount": "已有账户？登录",
+    "errorUsernameShort": "❌ 用户名至少需要3个字符",
+    "errorUsernameInvalid": "❌ 用户名只能包含字母和数字",
+    "errorEmailInvalid": "❌ 邮箱地址无效",
+    "errorPasswordShort": "❌ 密码至少需要6个字符",
+    "errorPasswordsMismatch": "❌ 密码不匹配",
+    "errorRegister": "注册失败",
+    "errorConnection": "连接错误"
+  },
+
+  "api": {
+    "title": "连接 Binance API",
+    "ipWhitelistTitle": "🔐 强制安全步骤 — IP 白名单",
+    "ipWhitelistDesc": "为了保护您的资金，请将 API 密钥限制为仅我们的服务器 IP：",
+    "ipCopyHint": "点击复制",
+    "ipCopiedSuccess": "✅ IP 已复制到剪贴板",
+    "step1": "进入 Binance → API Management",
+    "step2": "点击密钥的 \"Edit Restrictions\"",
+    "step3": "选择 \"Restrict access to trusted IPs only\"",
+    "step4": "粘贴上方的 IP 并保存",
+    "step5": "启用：Reading + Futures",
+    "step6": "保持禁用：Withdrawals",
+    "checkIpTitle": "我已启用 IP 白名单",
+    "checkIpSubtitle": "我已在 API 设置中设置 IP：{ip}",
+    "checkWithdrawTitle": "提现权限已禁用",
+    "checkWithdrawSubtitle": "Enable Withdrawals 未激活",
+    "apiKey": "API Key",
+    "apiKeyHint": "粘贴您的 Binance API Key",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "粘贴您的 Binance API Secret",
+    "saveButton": "保存 API 密钥",
+    "saveAndContinue": "保存并继续 →",
+    "successSaved": "✅ API 密钥保存成功",
+    "errorIpRequired": "⚠️ 必须先确认启用 IP 白名单",
+    "errorWithdrawRequired": "⚠️ 必须确认提现权限已禁用",
+    "errorKeysInvalid": "❌ 请输入有效的 API Key 和 Secret",
+    "errorSaveFailed": "保存失败",
+    "encryptionNote": "🔒 您的密钥在我们的数据库中加密"
+  },
+
+  "welcome": {
+    "title": "欢迎！🎉",
+    "subtitle": "您的账户已成功创建",
+    "infoReady": "您的账户已可使用",
+    "infoReadyDesc": "Binance API 密钥已成功连接",
+    "infoPending": "等待管理员激活",
+    "infoPendingDesc": "联系客服后您的订阅将被激活",
+    "infoNotifications": "交易通知",
+    "infoNotificationsDesc": "您将收到每笔自动开仓或平仓的通知",
+    "goToDashboard": "进入仪表板 →"
+  },
+
+  "dashboard": {
+    "title": "仪表板",
+    "balance": "余额",
+    "openTrades": "持仓",
+    "totalPnl": "总盈亏",
+    "winRate": "胜率",
+    "tradingStatus": "交易状态",
+    "active": "活跃",
+    "inactive": "停止",
+    "logout": "登出",
+    "settings": "设置",
+    "language": "语言",
+    "myTrades": "我的交易",
+    "linkApi": "连接 API 密钥"
+  },
+
+  "language": {
+    "title": "选择语言",
+    "subtitle": "选择您的首选语言",
+    "system": "系统默认"
+  }
+}

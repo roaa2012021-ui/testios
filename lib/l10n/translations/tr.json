@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "Profesyonel Copy Trading Sistemi",
+
+  "common": {
+    "next": "İleri",
+    "back": "Geri",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "loading": "Yükleniyor...",
+    "error": "Hata",
+    "success": "Başarılı",
+    "retry": "Tekrar Dene",
+    "skip": "Atla",
+    "continue": "Devam",
+    "done": "Tamam",
+    "close": "Kapat"
+  },
+
+  "login": {
+    "title": "Giriş Yap",
+    "subtitle": "Başlamak için giriş yapın",
+    "username": "Kullanıcı Adı",
+    "password": "Şifre",
+    "loginButton": "Giriş Yap",
+    "or": "VEYA",
+    "createAccount": "🚀 Yeni Hesap Oluştur",
+    "noAccount": "Hesabınız yok mu?",
+    "errorInvalid": "Geçersiz bilgiler",
+    "errorConnection": "Bağlantı hatası"
+  },
+
+  "register": {
+    "title": "🚀 Yeni Hesap Oluştur",
+    "subtitle": "Profesyonel Copy Trading sistemimize katılın",
+    "username": "Kullanıcı Adı",
+    "usernameHint": "username",
+    "email": "E-posta Adresi",
+    "emailHint": "name@example.com",
+    "password": "Şifre",
+    "passwordHint": "••••••",
+    "confirmPassword": "Şifreyi Onayla",
+    "registerButton": "Hesap Oluştur →",
+    "haveAccount": "Hesabınız var mı? Giriş yapın",
+    "errorUsernameShort": "❌ Kullanıcı adı en az 3 karakter olmalı",
+    "errorUsernameInvalid": "❌ Kullanıcı adı sadece harf ve rakam içermelidir",
+    "errorEmailInvalid": "❌ Geçersiz e-posta adresi",
+    "errorPasswordShort": "❌ Şifre en az 6 karakter olmalı",
+    "errorPasswordsMismatch": "❌ Şifreler eşleşmiyor",
+    "errorRegister": "Kayıt başarısız",
+    "errorConnection": "Bağlantı hatası"
+  },
+
+  "api": {
+    "title": "Binance API Bağla",
+    "ipWhitelistTitle": "🔐 Zorunlu Güvenlik Adımı — IP Whitelist",
+    "ipWhitelistDesc": "Fonlarınızı korumak için API anahtarlarınızı yalnızca sunucu IP'mize kısıtlayın:",
+    "ipCopyHint": "Kopyalamak için dokunun",
+    "ipCopiedSuccess": "✅ IP panoya kopyalandı",
+    "step1": "Binance → API Management bölümüne gidin",
+    "step2": "Anahtarınızda \"Edit Restrictions\" tıklayın",
+    "step3": "\"Restrict access to trusted IPs only\" seçin",
+    "step4": "Yukarıdaki IP'yi yapıştırın ve kaydedin",
+    "step5": "Etkinleştirin: Reading + Futures",
+    "step6": "Devre dışı bırakın: Withdrawals",
+    "checkIpTitle": "IP Whitelist'i etkinleştirdim",
+    "checkIpSubtitle": "API ayarlarında IP: {ip} ayarladım",
+    "checkWithdrawTitle": "Çekim izni devre dışı",
+    "checkWithdrawSubtitle": "Enable Withdrawals etkin DEĞİL",
+    "apiKey": "API Key",
+    "apiKeyHint": "Binance API Key'inizi yapıştırın",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "Binance API Secret'ınızı yapıştırın",
+    "saveButton": "API Anahtarlarını Kaydet",
+    "saveAndContinue": "Kaydet ve Devam Et →",
+    "successSaved": "✅ API anahtarları başarıyla kaydedildi",
+    "errorIpRequired": "⚠️ Önce IP Whitelist etkinleştirmeyi onaylamalısınız",
+    "errorWithdrawRequired": "⚠️ Çekim izninin devre dışı olduğunu onaylamalısınız",
+    "errorKeysInvalid": "❌ Lütfen geçerli API Key ve Secret girin",
+    "errorSaveFailed": "Kaydetme başarısız",
+    "encryptionNote": "🔒 Anahtarlarınız veritabanımızda şifrelenmiştir"
+  },
+
+  "welcome": {
+    "title": "Hoş Geldiniz! 🎉",
+    "subtitle": "Hesabınız başarıyla oluşturuldu",
+    "infoReady": "Hesabınız kullanıma hazır",
+    "infoReadyDesc": "Binance API anahtarları başarıyla bağlandı",
+    "infoPending": "Admin aktivasyonu bekleniyor",
+    "infoPendingDesc": "Destek ile iletişime geçtikten sonra aboneliğiniz aktive edilecek",
+    "infoNotifications": "İşlem bildirimleri",
+    "infoNotificationsDesc": "Otomatik olarak açılan veya kapanan her işlem için bildirim alacaksınız",
+    "goToDashboard": "Panele Git →"
+  },
+
+  "dashboard": {
+    "title": "Panel",
+    "balance": "Bakiye",
+    "openTrades": "Açık İşlemler",
+    "totalPnl": "Toplam K/Z",
+    "winRate": "Kazanma Oranı",
+    "tradingStatus": "İşlem Durumu",
+    "active": "Aktif",
+    "inactive": "Pasif",
+    "logout": "Çıkış Yap",
+    "settings": "Ayarlar",
+    "language": "Dil",
+    "myTrades": "İşlemlerim",
+    "linkApi": "API Anahtarlarını Bağla"
+  },
+
+  "language": {
+    "title": "Dil Seçin",
+    "subtitle": "Tercih ettiğiniz dili seçin",
+    "system": "Sistem Varsayılanı"
+  }
+}

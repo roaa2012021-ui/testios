@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "Sistem Copy Trading Profesional",
+
+  "common": {
+    "next": "Selanjutnya",
+    "back": "Kembali",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "loading": "Memuat...",
+    "error": "Kesalahan",
+    "success": "Berhasil",
+    "retry": "Coba lagi",
+    "skip": "Lewati",
+    "continue": "Lanjutkan",
+    "done": "Selesai",
+    "close": "Tutup"
+  },
+
+  "login": {
+    "title": "Masuk",
+    "subtitle": "Masuk untuk memulai",
+    "username": "Nama Pengguna",
+    "password": "Kata Sandi",
+    "loginButton": "Masuk",
+    "or": "ATAU",
+    "createAccount": "🚀 Buat Akun Baru",
+    "noAccount": "Tidak punya akun?",
+    "errorInvalid": "Kredensial tidak valid",
+    "errorConnection": "Kesalahan koneksi"
+  },
+
+  "register": {
+    "title": "🚀 Buat Akun Baru",
+    "subtitle": "Bergabunglah dengan sistem Copy Trading profesional kami",
+    "username": "Nama Pengguna",
+    "usernameHint": "username",
+    "email": "Alamat Email",
+    "emailHint": "name@example.com",
+    "password": "Kata Sandi",
+    "passwordHint": "••••••",
+    "confirmPassword": "Konfirmasi Kata Sandi",
+    "registerButton": "Buat Akun →",
+    "haveAccount": "Punya akun? Masuk",
+    "errorUsernameShort": "❌ Nama pengguna harus minimal 3 karakter",
+    "errorUsernameInvalid": "❌ Nama pengguna hanya boleh berisi huruf dan angka",
+    "errorEmailInvalid": "❌ Alamat email tidak valid",
+    "errorPasswordShort": "❌ Kata sandi harus minimal 6 karakter",
+    "errorPasswordsMismatch": "❌ Kata sandi tidak cocok",
+    "errorRegister": "Pendaftaran gagal",
+    "errorConnection": "Kesalahan koneksi"
+  },
+
+  "api": {
+    "title": "Hubungkan Binance API",
+    "ipWhitelistTitle": "🔐 Langkah Keamanan Wajib — IP Whitelist",
+    "ipWhitelistDesc": "Untuk melindungi dana Anda, batasi kunci API Anda hanya ke IP server kami:",
+    "ipCopyHint": "Ketuk untuk menyalin",
+    "ipCopiedSuccess": "✅ IP disalin ke clipboard",
+    "step1": "Buka Binance → API Management",
+    "step2": "Klik \"Edit Restrictions\" pada kunci Anda",
+    "step3": "Pilih \"Restrict access to trusted IPs only\"",
+    "step4": "Tempel IP di atas dan simpan",
+    "step5": "Aktifkan: Reading + Futures",
+    "step6": "Tetap nonaktifkan: Withdrawals",
+    "checkIpTitle": "Saya telah mengaktifkan IP Whitelist",
+    "checkIpSubtitle": "Saya telah mengatur IP: {ip} di pengaturan API",
+    "checkWithdrawTitle": "Izin penarikan dinonaktifkan",
+    "checkWithdrawSubtitle": "Enable Withdrawals TIDAK aktif",
+    "apiKey": "API Key",
+    "apiKeyHint": "Tempel API Key Binance Anda",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "Tempel API Secret Binance Anda",
+    "saveButton": "Simpan Kunci API",
+    "saveAndContinue": "Simpan dan Lanjutkan →",
+    "successSaved": "✅ Kunci API berhasil disimpan",
+    "errorIpRequired": "⚠️ Anda harus mengonfirmasi aktivasi IP Whitelist terlebih dahulu",
+    "errorWithdrawRequired": "⚠️ Anda harus mengonfirmasi izin penarikan dinonaktifkan",
+    "errorKeysInvalid": "❌ Mohon masukkan API Key dan Secret yang valid",
+    "errorSaveFailed": "Gagal menyimpan",
+    "encryptionNote": "🔒 Kunci Anda dienkripsi di database kami"
+  },
+
+  "welcome": {
+    "title": "Selamat Datang! 🎉",
+    "subtitle": "Akun Anda berhasil dibuat",
+    "infoReady": "Akun Anda siap digunakan",
+    "infoReadyDesc": "Kunci Binance API berhasil terhubung",
+    "infoPending": "Menunggu aktivasi admin",
+    "infoPendingDesc": "Langganan Anda akan diaktifkan setelah menghubungi dukungan",
+    "infoNotifications": "Notifikasi perdagangan",
+    "infoNotificationsDesc": "Anda akan menerima notifikasi untuk setiap perdagangan yang dibuka atau ditutup secara otomatis",
+    "goToDashboard": "Ke Dashboard →"
+  },
+
+  "dashboard": {
+    "title": "Dashboard",
+    "balance": "Saldo",
+    "openTrades": "Perdagangan Terbuka",
+    "totalPnl": "Total P&L",
+    "winRate": "Tingkat Kemenangan",
+    "tradingStatus": "Status Trading",
+    "active": "Aktif",
+    "inactive": "Tidak Aktif",
+    "logout": "Keluar",
+    "settings": "Pengaturan",
+    "language": "Bahasa",
+    "myTrades": "Perdagangan Saya",
+    "linkApi": "Hubungkan Kunci API"
+  },
+
+  "language": {
+    "title": "Pilih Bahasa",
+    "subtitle": "Pilih bahasa pilihan Anda",
+    "system": "Default Sistem"
+  }
+}

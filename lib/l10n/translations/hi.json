@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "व्यावसायिक कॉपी ट्रेडिंग सिस्टम",
+
+  "common": {
+    "next": "अगला",
+    "back": "वापस",
+    "save": "सहेजें",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "success": "सफलता",
+    "retry": "पुनः प्रयास",
+    "skip": "छोड़ें",
+    "continue": "जारी रखें",
+    "done": "पूर्ण",
+    "close": "बंद करें"
+  },
+
+  "login": {
+    "title": "साइन इन",
+    "subtitle": "शुरू करने के लिए साइन इन करें",
+    "username": "उपयोगकर्ता नाम",
+    "password": "पासवर्ड",
+    "loginButton": "साइन इन",
+    "or": "या",
+    "createAccount": "🚀 नया खाता बनाएं",
+    "noAccount": "खाता नहीं है?",
+    "errorInvalid": "अमान्य प्रमाण-पत्र",
+    "errorConnection": "कनेक्शन त्रुटि"
+  },
+
+  "register": {
+    "title": "🚀 नया खाता बनाएं",
+    "subtitle": "हमारे व्यावसायिक कॉपी ट्रेडिंग सिस्टम में शामिल हों",
+    "username": "उपयोगकर्ता नाम",
+    "usernameHint": "username",
+    "email": "ईमेल पता",
+    "emailHint": "name@example.com",
+    "password": "पासवर्ड",
+    "passwordHint": "••••••",
+    "confirmPassword": "पासवर्ड की पुष्टि करें",
+    "registerButton": "खाता बनाएं →",
+    "haveAccount": "खाता है? साइन इन करें",
+    "errorUsernameShort": "❌ उपयोगकर्ता नाम कम से कम 3 अक्षर होना चाहिए",
+    "errorUsernameInvalid": "❌ उपयोगकर्ता नाम में केवल अक्षर और संख्याएं होनी चाहिए",
+    "errorEmailInvalid": "❌ अमान्य ईमेल पता",
+    "errorPasswordShort": "❌ पासवर्ड कम से कम 6 अक्षर होना चाहिए",
+    "errorPasswordsMismatch": "❌ पासवर्ड मेल नहीं खाते",
+    "errorRegister": "पंजीकरण विफल",
+    "errorConnection": "कनेक्शन त्रुटि"
+  },
+
+  "api": {
+    "title": "Binance API कनेक्ट करें",
+    "ipWhitelistTitle": "🔐 अनिवार्य सुरक्षा चरण — IP Whitelist",
+    "ipWhitelistDesc": "अपने धन की रक्षा के लिए, अपने API कुंजियों को केवल हमारे सर्वर IP तक सीमित करें:",
+    "ipCopyHint": "कॉपी करने के लिए टैप करें",
+    "ipCopiedSuccess": "✅ IP क्लिपबोर्ड पर कॉपी किया गया",
+    "step1": "Binance पर जाएं → API Management",
+    "step2": "अपनी कुंजी पर \"Edit Restrictions\" क्लिक करें",
+    "step3": "\"Restrict access to trusted IPs only\" चुनें",
+    "step4": "ऊपर दिए गए IP को पेस्ट करें और सहेजें",
+    "step5": "सक्षम करें: Reading + Futures",
+    "step6": "अक्षम रखें: Withdrawals",
+    "checkIpTitle": "मैंने IP Whitelist सक्षम किया है",
+    "checkIpSubtitle": "मैंने API सेटिंग्स में IP: {ip} सेट किया है",
+    "checkWithdrawTitle": "निकासी अनुमति अक्षम है",
+    "checkWithdrawSubtitle": "Enable Withdrawals सक्रिय नहीं है",
+    "apiKey": "API Key",
+    "apiKeyHint": "अपना Binance API Key पेस्ट करें",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "अपना Binance API Secret पेस्ट करें",
+    "saveButton": "API कुंजियाँ सहेजें",
+    "saveAndContinue": "सहेजें और जारी रखें →",
+    "successSaved": "✅ API कुंजियाँ सफलतापूर्वक सहेजी गईं",
+    "errorIpRequired": "⚠️ पहले IP Whitelist सक्रियण की पुष्टि करें",
+    "errorWithdrawRequired": "⚠️ निकासी अनुमति अक्षम होने की पुष्टि करें",
+    "errorKeysInvalid": "❌ कृपया वैध API Key और Secret दर्ज करें",
+    "errorSaveFailed": "सहेजने में विफल",
+    "encryptionNote": "🔒 आपकी कुंजियाँ हमारे डेटाबेस में एन्क्रिप्टेड हैं"
+  },
+
+  "welcome": {
+    "title": "स्वागत है! 🎉",
+    "subtitle": "आपका खाता सफलतापूर्वक बनाया गया",
+    "infoReady": "आपका खाता उपयोग के लिए तैयार है",
+    "infoReadyDesc": "Binance API कुंजियाँ सफलतापूर्वक जुड़ी हैं",
+    "infoPending": "एडमिन सक्रियण की प्रतीक्षा में",
+    "infoPendingDesc": "सहायता से संपर्क करने के बाद आपकी सदस्यता सक्रिय हो जाएगी",
+    "infoNotifications": "ट्रेड सूचनाएं",
+    "infoNotificationsDesc": "आपको स्वचालित रूप से खुले या बंद हर ट्रेड के लिए सूचनाएं प्राप्त होंगी",
+    "goToDashboard": "डैशबोर्ड पर जाएं →"
+  },
+
+  "dashboard": {
+    "title": "डैशबोर्ड",
+    "balance": "बैलेंस",
+    "openTrades": "खुले ट्रेड",
+    "totalPnl": "कुल लाभ/हानि",
+    "winRate": "जीत दर",
+    "tradingStatus": "ट्रेडिंग स्थिति",
+    "active": "सक्रिय",
+    "inactive": "निष्क्रिय",
+    "logout": "लॉग आउट",
+    "settings": "सेटिंग्स",
+    "language": "भाषा",
+    "myTrades": "मेरे ट्रेड",
+    "linkApi": "API कुंजी जोड़ें"
+  },
+
+  "language": {
+    "title": "भाषा चुनें",
+    "subtitle": "अपनी पसंदीदा भाषा चुनें",
+    "system": "सिस्टम डिफ़ॉल्ट"
+  }
+}

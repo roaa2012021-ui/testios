@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "Professional Copy Trading System",
+
+  "common": {
+    "next": "Next",
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "retry": "Retry",
+    "skip": "Skip",
+    "continue": "Continue",
+    "done": "Done",
+    "close": "Close"
+  },
+
+  "login": {
+    "title": "Sign In",
+    "subtitle": "Sign in to get started",
+    "username": "Username",
+    "password": "Password",
+    "loginButton": "Sign In",
+    "or": "OR",
+    "createAccount": "🚀 Create New Account",
+    "noAccount": "Don't have an account?",
+    "errorInvalid": "Invalid credentials",
+    "errorConnection": "Connection error"
+  },
+
+  "register": {
+    "title": "🚀 Create New Account",
+    "subtitle": "Join our professional Copy Trading system",
+    "username": "Username",
+    "usernameHint": "username",
+    "email": "Email Address",
+    "emailHint": "name@example.com",
+    "password": "Password",
+    "passwordHint": "••••••",
+    "confirmPassword": "Confirm Password",
+    "registerButton": "Create Account →",
+    "haveAccount": "Have an account? Sign in",
+    "errorUsernameShort": "❌ Username must be at least 3 characters",
+    "errorUsernameInvalid": "❌ Username must contain only letters and numbers",
+    "errorEmailInvalid": "❌ Invalid email address",
+    "errorPasswordShort": "❌ Password must be at least 6 characters",
+    "errorPasswordsMismatch": "❌ Passwords do not match",
+    "errorRegister": "Registration failed",
+    "errorConnection": "Connection error"
+  },
+
+  "api": {
+    "title": "Connect Binance API",
+    "ipWhitelistTitle": "🔐 Mandatory Security Step — IP Whitelist",
+    "ipWhitelistDesc": "To protect your funds, restrict your API keys to our server IP only:",
+    "ipCopyHint": "Tap to copy",
+    "ipCopiedSuccess": "✅ IP copied to clipboard",
+    "step1": "Go to Binance → API Management",
+    "step2": "Click \"Edit Restrictions\" on your key",
+    "step3": "Choose \"Restrict access to trusted IPs only\"",
+    "step4": "Paste the IP above and save",
+    "step5": "Enable: Reading + Futures",
+    "step6": "Keep disabled: Withdrawals",
+    "checkIpTitle": "I have enabled IP Whitelist",
+    "checkIpSubtitle": "I have set the IP: {ip} in API settings",
+    "checkWithdrawTitle": "Withdrawal permission is disabled",
+    "checkWithdrawSubtitle": "Enable Withdrawals is NOT activated",
+    "apiKey": "API Key",
+    "apiKeyHint": "Paste your Binance API Key",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "Paste your Binance API Secret",
+    "saveButton": "Save API Keys",
+    "saveAndContinue": "Save and Continue →",
+    "successSaved": "✅ API Keys saved successfully",
+    "errorIpRequired": "⚠️ You must confirm IP Whitelist activation first",
+    "errorWithdrawRequired": "⚠️ You must confirm withdrawal permission is disabled",
+    "errorKeysInvalid": "❌ Please enter valid API Key and Secret",
+    "errorSaveFailed": "Failed to save",
+    "encryptionNote": "🔒 Your keys are encrypted in our database, no one can see them"
+  },
+
+  "welcome": {
+    "title": "Welcome! 🎉",
+    "subtitle": "Your account has been created successfully",
+    "infoReady": "Your account is ready to use",
+    "infoReadyDesc": "Binance API keys connected successfully",
+    "infoPending": "Pending admin activation",
+    "infoPendingDesc": "Your subscription will be activated after contacting support",
+    "infoNotifications": "Trade notifications",
+    "infoNotificationsDesc": "You will receive notifications for every trade opened or closed automatically",
+    "goToDashboard": "Go to Dashboard →"
+  },
+
+  "dashboard": {
+    "title": "Dashboard",
+    "balance": "Balance",
+    "openTrades": "Open Trades",
+    "totalPnl": "Total P&L",
+    "winRate": "Win Rate",
+    "tradingStatus": "Trading Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "logout": "Logout",
+    "settings": "Settings",
+    "language": "Language",
+    "myTrades": "My Trades",
+    "linkApi": "Link API Keys"
+  },
+
+  "language": {
+    "title": "Choose Language",
+    "subtitle": "Select your preferred language",
+    "system": "System Default"
+  }
+}

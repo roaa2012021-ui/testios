@@ -1,0 +1,118 @@
+{
+  "appName": "Copy Trading",
+  "appTagline": "Профессиональная система копитрейдинга",
+
+  "common": {
+    "next": "Далее",
+    "back": "Назад",
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "confirm": "Подтвердить",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "success": "Успех",
+    "retry": "Повторить",
+    "skip": "Пропустить",
+    "continue": "Продолжить",
+    "done": "Готово",
+    "close": "Закрыть"
+  },
+
+  "login": {
+    "title": "Вход",
+    "subtitle": "Войдите, чтобы начать",
+    "username": "Имя пользователя",
+    "password": "Пароль",
+    "loginButton": "Войти",
+    "or": "ИЛИ",
+    "createAccount": "🚀 Создать новый аккаунт",
+    "noAccount": "Нет аккаунта?",
+    "errorInvalid": "Неверные данные",
+    "errorConnection": "Ошибка подключения"
+  },
+
+  "register": {
+    "title": "🚀 Создать новый аккаунт",
+    "subtitle": "Присоединяйтесь к нашей профессиональной системе копитрейдинга",
+    "username": "Имя пользователя",
+    "usernameHint": "username",
+    "email": "Электронная почта",
+    "emailHint": "name@example.com",
+    "password": "Пароль",
+    "passwordHint": "••••••",
+    "confirmPassword": "Подтвердите пароль",
+    "registerButton": "Создать аккаунт →",
+    "haveAccount": "Есть аккаунт? Войти",
+    "errorUsernameShort": "❌ Имя пользователя должно быть не менее 3 символов",
+    "errorUsernameInvalid": "❌ Имя пользователя должно содержать только буквы и цифры",
+    "errorEmailInvalid": "❌ Неверный адрес электронной почты",
+    "errorPasswordShort": "❌ Пароль должен быть не менее 6 символов",
+    "errorPasswordsMismatch": "❌ Пароли не совпадают",
+    "errorRegister": "Ошибка регистрации",
+    "errorConnection": "Ошибка подключения"
+  },
+
+  "api": {
+    "title": "Подключить Binance API",
+    "ipWhitelistTitle": "🔐 Обязательный шаг безопасности — IP Whitelist",
+    "ipWhitelistDesc": "Для защиты ваших средств ограничьте API ключи только нашим IP сервера:",
+    "ipCopyHint": "Нажмите, чтобы скопировать",
+    "ipCopiedSuccess": "✅ IP скопирован в буфер обмена",
+    "step1": "Перейдите в Binance → API Management",
+    "step2": "Нажмите \"Edit Restrictions\" на вашем ключе",
+    "step3": "Выберите \"Restrict access to trusted IPs only\"",
+    "step4": "Вставьте IP выше и сохраните",
+    "step5": "Включите: Reading + Futures",
+    "step6": "Оставьте отключённым: Withdrawals",
+    "checkIpTitle": "Я включил IP Whitelist",
+    "checkIpSubtitle": "Я установил IP: {ip} в настройках API",
+    "checkWithdrawTitle": "Разрешение на вывод отключено",
+    "checkWithdrawSubtitle": "Enable Withdrawals НЕ активирован",
+    "apiKey": "API Key",
+    "apiKeyHint": "Вставьте ваш Binance API Key",
+    "apiSecret": "API Secret",
+    "apiSecretHint": "Вставьте ваш Binance API Secret",
+    "saveButton": "Сохранить API ключи",
+    "saveAndContinue": "Сохранить и продолжить →",
+    "successSaved": "✅ API ключи успешно сохранены",
+    "errorIpRequired": "⚠️ Сначала подтвердите активацию IP Whitelist",
+    "errorWithdrawRequired": "⚠️ Подтвердите, что разрешение на вывод отключено",
+    "errorKeysInvalid": "❌ Введите действительные API Key и Secret",
+    "errorSaveFailed": "Ошибка сохранения",
+    "encryptionNote": "🔒 Ваши ключи зашифрованы в нашей базе данных"
+  },
+
+  "welcome": {
+    "title": "Добро пожаловать! 🎉",
+    "subtitle": "Ваш аккаунт успешно создан",
+    "infoReady": "Ваш аккаунт готов к использованию",
+    "infoReadyDesc": "Binance API ключи успешно подключены",
+    "infoPending": "Ожидает активации администратора",
+    "infoPendingDesc": "Ваша подписка будет активирована после связи с поддержкой",
+    "infoNotifications": "Уведомления о сделках",
+    "infoNotificationsDesc": "Вы будете получать уведомления о каждой автоматически открытой или закрытой сделке",
+    "goToDashboard": "Перейти к панели →"
+  },
+
+  "dashboard": {
+    "title": "Панель",
+    "balance": "Баланс",
+    "openTrades": "Открытые сделки",
+    "totalPnl": "Общая P&L",
+    "winRate": "Процент побед",
+    "tradingStatus": "Статус торговли",
+    "active": "Активен",
+    "inactive": "Неактивен",
+    "logout": "Выйти",
+    "settings": "Настройки",
+    "language": "Язык",
+    "myTrades": "Мои сделки",
+    "linkApi": "Подключить API ключи"
+  },
+
+  "language": {
+    "title": "Выберите язык",
+    "subtitle": "Выберите предпочитаемый язык",
+    "system": "По умолчанию"
+  }
+}
